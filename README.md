@@ -2,7 +2,7 @@
 
 A simulated smart parking/garage controller built on an ESP32 using MicroPython in Wokwi. It tracks vehicle entry and exit events up to a capacity of 15 cars and updates status indicator LEDs in real time.
 
-**Live Simulation:** [Open in Wokwi](https://wokwi.com)
+**Live Simulation:** [Open in Wokwi]([https://wokwi.com](https://wokwi.com/projects/472995737004548097))
 
 ## How It Works
 - **Entry Button (GPIO 12):** Increments the car counter (up to 15) and blinks the Yellow LED (GPIO 2).
